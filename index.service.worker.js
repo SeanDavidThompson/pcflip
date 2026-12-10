@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796936985|2719763';
+const CACHE_VERSION = '1796946007|4385339';
 /** @type {string} */
 const CACHE_PREFIX = 'PC Flip-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
